@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CareerFit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HOME PAGE -->
+
+    <div class="container" id="home">
+
+        <h1>CareerFit</h1>
+
+        <h2>
+            Smart Placement Readiness & Career Recommendation System
+        </h2>
+
+        <p>
+            Discover your strengths, identify your skill gaps,
+            and understand what you should improve for your career.
+        </p>
+
+        <button onclick="startAssessment()">
+            Start Assessment
+        </button>
+
+    </div>
+
+
+    <!-- STUDENT PROFILE -->
+
+    <div class="container hidden" id="profile">
+
+        <h2>Student Profile</h2>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+        >
+
+        <select id="career">
+
+            <option value="">
+                Select your career goal
+            </option>
+
+            <option value="software">
+                Software Developer
+            </option>
+
+            <option value="data">
+                Data Analyst
+            </option>
+
+            <option value="web">
+                Web Developer
+            </option>
+
+        </select>
+
+
+        <button onclick="startTest()">
+            Start Skill Assessment
+        </button>
+
+    </div>
+
+
+    <!-- ASSESSMENT -->
+
+    <div class="container hidden" id="assessment">
+
+        <h2 id="questionNumber">
+            Question 1
+        </h2>
+
+        <h2 id="questionText">
+            Question
+        </h2>
+
+        <div id="options"></div>
+
+    </div>
+
+
+    <!-- RESULT -->
+
+    <div class="container hidden" id="result">
+
+        <h2>
+            Career Readiness Result
+        </h2>
+
+        <h1 id="score">
+            0/100
+        </h1>
+
+        <p id="careerResult"></p>
+
+        <p id="status"></p>
+
+
+        <h3>
+            Your Strengths
+        </h3>
+
+        <p id="strengths"></p>
+
+
+        <h3>
+            Skill Gaps
+        </h3>
+
+        <p id="gaps"></p>
+
+
+        <h3>
+            Priority Recommendation
+        </h3>
+
+        <p id="recommendation"></p>
+
+
+        <h3>
+            What To Study
+        </h3>
+
+        <p id="study"></p>
+
+
+        <button onclick="location.reload()">
+            Start Again
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
